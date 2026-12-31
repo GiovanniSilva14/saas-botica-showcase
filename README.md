@@ -7,7 +7,7 @@ Sistema web multi-tenant para boticas: punto de venta, inventario por lotes y ve
 > **Estado:** en desarrollo, con las funciones principales terminadas. Aún no emite boletas reales ni acredita uso por clientes.
 > **Código privado.** Este repositorio muestra el diseño, las decisiones y los resultados.
 
-**Contenido:** [Problema](#el-problema) · [Funciones](#funciones) · [Capturas](#capturas) · [Arquitectura](#arquitectura) · [Datos](#modelo-de-datos) · [Decisiones](#tres-decisiones-técnicas) · [Calidad](#calidad) · [Qué haría distinto](#qué-haría-distinto) · [Mi rol](#mi-rol)
+**Contenido:** [Problema](#el-problema) · [Funciones](#funciones) · [Arquitectura](#arquitectura) · [Datos](#modelo-de-datos) · [Decisiones](#tres-decisiones-técnicas) · [Calidad](#calidad) · [Qué haría distinto](#qué-haría-distinto) · [Mi rol](#mi-rol)
 
 ## El problema
 
@@ -42,10 +42,6 @@ El sistema registra cada entrada y salida por lote, y de ahí obtiene el stock, 
 | Despliegue | 🟡 | Contenedores, HTTPS y respaldos cifrados preparados; sin uso real acreditado |
 | Facturas y notas de crédito | ⬜ | |
 | Transferencias entre sedes | ⬜ | |
-
-## Capturas
-
-*En preparación. Todas usarán datos ficticios.*
 
 ## Arquitectura
 
