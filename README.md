@@ -170,7 +170,7 @@ Los lotes vencidos quedan fuera, la base rechaza existencias negativas y repetir
 
 | Medida | Resultado |
 |---|---|
-| Pruebas automatizadas | **2262 aprobadas de 2262** (31 de diciembre de 2026) |
+| Pruebas automatizadas | **2268 aprobadas de 2268** (31 de diciembre de 2026) |
 | Base de datos de las pruebas | PostgreSQL real, no un sustituto en memoria |
 | Concurrencia | Última unidad en disputa, ventas repetidas y pagos simultáneos |
 | Búsqueda de productos | Una prueba exige menos de 300 ms con 10 000 productos |
